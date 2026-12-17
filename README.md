@@ -1,4 +1,4 @@
 # GA6 Night Chart Report
 
-- Assignment: `800951ec249662ee6711fd86`
+- Assignment: `6efd7cfb481e8f26f35598fc`
 - Dates: `12`
